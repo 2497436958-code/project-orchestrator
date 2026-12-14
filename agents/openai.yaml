@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Orchestrator"
+  short_description: "Coordinate large projects with scoped agent work"
+  default_prompt: "Use $project-orchestrator to plan and execute this large project with scoped subprojects and integration gates."
+
+policy:
+  allow_implicit_invocation: true
